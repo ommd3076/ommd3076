@@ -1,6 +1,6 @@
 # Om M Doddamani
 
-Founder at Cerenetics. Third-year Computer Science and Engineering student at VVCE, Mysuru. I work on AI, optimization and systems.
+Founder at Cerenetics. Third-year Computer Science student at VVCE, Mysuru. Building software for the systems behind real world organisations, with AI and optimization.
 
 ## Projects
 
